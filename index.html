@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>מוטי אינסטלטור מומלץ — גל אור אינסטלציה | קונספט דמו</title>
+<meta name="description" content="מוטי אינסטלטור מומלץ / גל אור אינסטלציה, חיפה. תיקוני פנים צנרת ללא הרס, איתור נזילות, פתיחת סתימות, דודי שמש וחשמל. 15+ שנות ניסיון. דירוג 9.73 במידרג מ־122 חוות דעת. 052-514-1472">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Heebo:wght@200;300;400;500;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#03222c;--ink:#eef3ec;--copper:#e08a4c;--copper2:#f4b183;--aqua:#5eead4;--mut:#9db8b4;--hair:rgba(238,243,236,.18)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scrollbar-width:thin;scrollbar-color:#14505e #03222c}
+body{background:var(--deep);color:var(--ink);font-family:'Heebo',sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::after{content:'';position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 9s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(-1%,2%)}}
+#vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(95% 80% at 50% 45%,transparent 50%,rgba(1,12,16,.72) 100%)}
+::selection{background:var(--copper);color:#fff}
+a{color:inherit;text-decoration:none}
+#pipe{position:fixed;inset:0;z-index:0}
+#pipe canvas{display:block}
+.hud{position:fixed;z-index:5;pointer-events:none;font-family:'IBM Plex Mono',monospace;direction:ltr;text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.hud .lab{font-size:9.5px;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
+.hud .val{font-size:15px;color:var(--ink);letter-spacing:.05em}
+#hud-tl{top:86px;left:28px}
+#hud-tr{top:86px;right:28px;text-align:right}
+.hud .row{margin-bottom:12px}
+#hud-status{color:var(--copper2)}
+#hud-status.sealed{color:var(--aqua)}
+@media(max-width:760px){#hud-tr{display:none}#hud-tl{top:74px;left:18px}.hud .val{font-size:13px}}
+header{position:fixed;top:0;right:0;left:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 32px}
+.brand{cursor:pointer;line-height:1.2;text-shadow:0 2px 18px rgba(0,0,0,.85)}
+.brand .en{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.42em;direction:ltr;text-align:right;color:var(--copper2)}
+.brand .he{font-family:'Secular One',sans-serif;font-size:19px;letter-spacing:.02em}
+nav{display:flex;gap:30px;font-size:13.5px;letter-spacing:.1em;text-shadow:0 2px 14px rgba(0,0,0,.9)}
+nav a{opacity:.8;transition:opacity .3s;cursor:pointer}nav a:hover{opacity:1;color:var(--copper2)}
+.call-pill{border:1px solid rgba(244,177,131,.65);border-radius:999px;padding:9px 20px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;direction:ltr;background:rgba(3,34,44,.45);backdrop-filter:blur(4px);transition:.3s}
+.call-pill:hover{background:var(--copper);color:#1a0e04;border-color:var(--copper)}
+@media(max-width:760px){nav{display:none}header{padding:14px 18px}.brand .he{font-size:16px}.call-pill{padding:7px 14px;font-size:12.5px}}
+#journey{position:relative;z-index:2;height:1400vh}
+.stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.panel{position:absolute;z-index:6;opacity:0;pointer-events:none;text-shadow:0 2px 34px rgba(0,0,0,.97),0 0 12px rgba(0,0,0,.75);will-change:transform,opacity}
+.panel a{pointer-events:auto}
+.kicker{font-family:'IBM Plex Mono',monospace;direction:ltr;font-size:11px;letter-spacing:.38em;color:var(--aqua);margin-bottom:16px;text-align:right}
+.hero-title{bottom:9vh;right:5vw;left:5vw;opacity:1}
+.hero-title h1{font-family:'Secular One',sans-serif;font-weight:400;font-size:clamp(44px,8.2vw,118px);line-height:1.02;letter-spacing:-.01em}
+.hero-title h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--copper2)}
+.hero-title h1 .solid{color:var(--copper2)}
+.line-mask{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.line-inner{display:block;will-change:transform}
+.hero-sub{top:21.5vh;right:5vw;max-width:360px;font-size:16.5px;line-height:1.85;color:#d7e4de;opacity:1}
+.hero-sub b{font-weight:500;color:#fff}
+.rating-chip{display:inline-flex;gap:10px;align-items:center;margin-top:18px;border:1px solid rgba(94,234,212,.45);border-radius:999px;padding:8px 18px;font-size:14px;background:rgba(3,34,44,.55);backdrop-filter:blur(4px)}
+.rating-chip b{font-family:'IBM Plex Mono',monospace;direction:ltr;color:var(--aqua);font-size:17px;font-weight:500}
+.scroll-hint{position:absolute;bottom:118px;left:28px;z-index:6;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.38em;color:var(--mut);direction:ltr;display:flex;align-items:center;gap:14px}
+.scroll-hint::after{content:'';width:56px;height:1px;background:linear-gradient(90deg,var(--copper),transparent);animation:hintline 2.4s ease-in-out infinite;transform-origin:left}
+@keyframes hintline{0%,100%{transform:scaleX(.35);opacity:.5}50%{transform:scaleX(1);opacity:1}}
+@media(max-width:760px){.hero-sub{top:17.5vh;right:20px;left:20px;max-width:none;font-size:14px}.hero-title{bottom:18vh;right:20px;left:20px}.hero-title h1{font-size:clamp(36px,11vw,52px)}.hero-title h1 em{-webkit-text-stroke:1.4px var(--copper2)}.scroll-hint{display:none}.rating-chip{font-size:12.5px;padding:7px 14px}}
+.station{top:50%;width:min(470px,88vw)}
+.station.side-r{right:5vw}.station.side-l{left:8.5vw}
+.station .num{font-family:'Secular One',sans-serif;font-size:clamp(76px,9vw,132px);line-height:.9;direction:ltr;text-align:right;color:transparent;-webkit-text-stroke:2px rgba(244,177,131,.75)}
+.station .num small{font-size:14px;letter-spacing:.45em;color:var(--mut);-webkit-text-stroke:0;font-family:'IBM Plex Mono',monospace;margin-right:16px;vertical-align:middle}
+.station h2,.scene h2{font-family:'Secular One',sans-serif;font-weight:400;font-size:clamp(32px,4vw,54px);margin:10px 0 16px;line-height:1.12}
+.station h2 em,.scene h2 em{font-style:normal;color:var(--copper2)}
+.station p,.scene p{font-size:16.5px;line-height:1.9;color:#d7e4de;max-width:430px}
+.station p b,.scene p b{color:#fff;font-weight:500}
+.cta{display:inline-flex;align-items:center;gap:16px;margin-top:28px;font-size:13.5px;letter-spacing:.2em;color:var(--copper2)}
+.cta .line{width:52px;height:1px;background:var(--copper);transition:width .4s}
+.cta:hover .line{width:88px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;max-width:460px}
+.chips span{border:1px solid rgba(238,243,236,.3);border-radius:999px;padding:7px 15px;font-size:13px;color:#e8efe9;background:rgba(3,34,44,.45);backdrop-filter:blur(3px)}
+@media(max-width:760px){.station{top:auto;bottom:15vh}.station.side-r,.station.side-l{right:20px;left:20px}.station p,.scene p{font-size:14.5px;line-height:1.75}.station .num{-webkit-text-stroke:1.4px rgba(244,177,131,.75)}}
+.scene{top:50%;width:min(560px,90vw)}
+.scene.side-r{right:5vw}.scene.side-l{left:8.5vw}
+.reviews-panel{right:5vw}
+.reviews-panel .score{font-family:'Secular One',sans-serif;font-size:clamp(130px,18vw,260px);line-height:.88;direction:ltr;text-align:right;color:var(--copper2);text-shadow:0 0 70px rgba(224,138,76,.45),0 2px 30px rgba(0,0,0,.9)}
+.reviews-panel .stars{color:var(--aqua);font-size:22px;letter-spacing:.4em;direction:ltr;text-align:right;margin:8px 0 18px}
+.facts{margin-top:26px;border-top:1px solid var(--hair);max-width:470px}
+.facts div{display:flex;justify-content:flex-start;gap:18px;padding:12px 8px;border-bottom:1px solid var(--hair);font-size:15px;background:rgba(3,34,44,.45);backdrop-filter:blur(3px)}
+.facts .k{min-width:104px;text-align:left;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--aqua);direction:ltr;padding-top:5px}
+.facts b{font-weight:500}
+@media(max-width:760px){.scene{top:auto;bottom:15vh}.scene.side-r,.scene.side-l,.reviews-panel{right:20px;left:20px}.facts div{font-size:13.5px;padding:9px 2px}}
+.book-panel{right:5vw;left:5vw;bottom:8vh;top:auto;width:auto}
+.book-panel .phone{display:inline-block;font-family:'Secular One',sans-serif;font-size:clamp(52px,10vw,148px);line-height:1.05;direction:ltr;transition:color .3s;letter-spacing:.01em}
+.book-panel .phone:hover{color:var(--copper2)}
+.wa-btn{display:inline-flex;align-items:center;gap:12px;margin-top:20px;background:#22c15e;color:#04150a;font-weight:700;font-size:16px;border-radius:999px;padding:14px 30px;transition:.3s;box-shadow:0 10px 40px rgba(34,193,94,.35)}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 16px 48px rgba(34,193,94,.5)}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:4.5vh;max-width:1180px}
+.book-grid div{border-top:1px solid var(--hair);padding-top:15px;line-height:1.8;color:#d7e4de;font-size:15px}
+.book-grid .k{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--aqua);direction:ltr;margin-bottom:9px}
+.book-grid b{color:#fff;font-weight:500}
+.footline{margin-top:4vh;padding-left:140px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#8fa8a3;line-height:1.7}
+.footline .en{font-family:'IBM Plex Mono',monospace;direction:ltr;letter-spacing:.2em;font-size:10px;text-transform:uppercase}
+@media(max-width:760px){.book-panel{bottom:12.5vh;right:20px;left:20px}.book-panel h2{font-size:29px}.book-panel .phone{font-size:12.8vw}.book-grid{grid-template-columns:1fr;gap:8px;margin-top:2.2vh}.book-grid div{padding:9px 12px;font-size:12.5px;line-height:1.65;background:rgba(3,34,44,.58);backdrop-filter:blur(4px)}.footline{margin-top:2vh;padding-left:0}.footline .en{display:none}.wa-btn{font-size:14.5px;padding:12px 24px}}
+#rail{position:fixed;z-index:8;left:28px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:16px}
+#rail button{background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:12px;color:var(--mut);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.14em;direction:ltr;padding:2px 0;transition:color .3s;text-shadow:0 1px 10px rgba(0,0,0,.85)}
+#rail button .bar{width:22px;height:1px;background:currentColor;transition:width .4s}
+#rail button.active{color:var(--copper2)}#rail button.active .bar{width:46px}
+@media(max-width:760px){#rail{left:14px;gap:12px}#rail button{font-size:0}}
+#gauge{position:fixed;z-index:7;bottom:22px;left:28px;direction:ltr;pointer-events:none;text-align:center}
+#gauge .lab{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.3em;color:var(--mut);margin-top:2px}
+#gauge .val{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--aqua)}
+@media(max-width:760px){#gauge{left:10px;bottom:74px;transform:scale(.64);transform-origin:bottom left}}
+#flowbar{position:fixed;z-index:7;bottom:0;right:0;left:0;height:64px;pointer-events:none;background:linear-gradient(to top,rgba(2,20,27,.92),transparent)}
+#flowbar svg{width:100%;height:100%;display:block}
+#flowbar .flow{position:absolute;bottom:16px;right:28px;font-family:'IBM Plex Mono',monospace;direction:ltr;font-size:11px;letter-spacing:.22em;color:var(--mut)}
+#flowbar .flow b{color:var(--aqua);font-weight:400;font-size:16px}
+@media(max-width:760px){#flowbar{height:48px}#flowbar .flow{right:16px;bottom:52px}}
+#callbar{position:fixed;z-index:30;bottom:0;right:0;left:0;display:none;background:rgba(4,28,37,.96);border-top:1px solid var(--hair);padding:13px 20px calc(13px + env(safe-area-inset-bottom))}
+#callbar .row{display:flex;gap:12px}
+#callbar a{flex:1;display:flex;justify-content:center;align-items:center;gap:10px;border-radius:999px;padding:11px 6px;font-size:15px;font-weight:500}
+#callbar .call{background:var(--copper);color:#1a0e04}
+#callbar .wa{background:#22c15e;color:#04150a}
+#callbar .num{font-family:'IBM Plex Mono',monospace;direction:ltr;font-size:12.5px;white-space:nowrap}
+@media(max-width:760px){#callbar{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="pipe" aria-hidden="true"></div><div id="vignette" aria-hidden="true"></div>
+<div class="hud" id="hud-tl" aria-hidden="true">
+  <div class="row"><div class="lab">Probe</div><div class="val">PIPE-CAM · INSIDE</div></div>
+  <div class="row"><div class="lab">Mode</div><div class="val" id="hud-mode">FLOW</div></div>
+</div>
+<div class="hud" id="hud-tr" aria-hidden="true">
+  <div class="row"><div class="lab">Depth in pipe</div><div class="val" id="hud-depth">0.0 m</div></div>
+  <div class="row"><div class="lab">Status</div><div class="val" id="hud-status">SCANNING…</div></div>
+</div>
+<header>
+  <a class="brand" data-goto="0"><div class="en">MOTI · GAL OR</div><div class="he">מוטי אינסטלטור מומלץ</div></a>
+  <nav><a data-goto="0.14">איתור נזילות</a><a data-goto="0.27">תיקון ללא הרס</a><a data-goto="0.66">דודים</a><a data-goto="0.93">יצירת קשר</a></nav>
+  <a class="call-pill" href="tel:+972525141472">052-514-1472</a>
+</header>
+<div id="rail" role="navigation" aria-label="ניווט בסצנות">
+  <button data-p="0.14"><span class="bar"></span>LEAK</button>
+  <button data-p="0.27"><span class="bar"></span>SEAL</button>
+  <button data-p="0.40"><span class="bar"></span>DRAIN</button>
+  <button data-p="0.53"><span class="bar"></span>PIPES</button>
+  <button data-p="0.66"><span class="bar"></span>HEAT</button>
+  <button data-p="0.79"><span class="bar"></span>9.73</button>
+  <button data-p="0.93"><span class="bar"></span>CALL</button>
+</div>
+<div id="gauge" aria-hidden="true">
+  <svg width="104" height="62" viewBox="0 0 104 62">
+    <path d="M8 56 A46 46 0 0 1 96 56" fill="none" stroke="rgba(238,243,236,.25)" stroke-width="2"/>
+    <path id="gauge-arc" d="M8 56 A46 46 0 0 1 96 56" fill="none" stroke="#5eead4" stroke-width="3" stroke-dasharray="145" stroke-dashoffset="60"/>
+    <line id="gauge-needle" x1="52" y1="56" x2="52" y2="18" stroke="#f4b183" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="52" cy="56" r="4" fill="#f4b183"/>
+  </svg>
+  <div class="val" id="gauge-val">3.0 bar</div>
+  <div class="lab">PRESSURE</div>
+</div>
+<div id="flowbar" aria-hidden="true">
+  <svg preserveAspectRatio="none" viewBox="0 0 1200 64"><path id="flow-path" fill="none" stroke="#5eead4" stroke-width="1.6" opacity=".8"/></svg>
+  <div class="flow">FLOW <b id="flow-val">12.4</b> L/MIN</div>
+</div>
+<section id="journey"><div class="stage">
+  <div class="panel hero-sub" id="hero-sub">
+    נכנסים לתוך הצינור, מתחת לדירה.<br>
+    <b>מוטי — גל אור אינסטלציה</b>, חיפה. יותר מ־15 שנות ניסיון בתיקוני פנים צנרת <b>ללא הרס</b> ובאיתור נזילות.
+    <br><span class="rating-chip"><b>9.73</b> דירוג במידרג · 122 חוות דעת</span>
+  </div>
+  <div class="panel hero-title" id="hero-title">
+    <div class="kicker">INSIDE THE PIPE — NO DEMOLITION · HAIFA</div>
+    <h1><span class="line-mask"><span class="line-inner">מתקנים את הצינור.</span></span><span class="line-mask"><span class="line-inner"><em>לא שוברים את הבית.</em></span></span></h1>
+  </div>
+  <div class="scroll-hint" id="scroll-hint">SCROLL — ENTER THE PIPE</div>
+
+  <article class="panel station side-r" data-c="0.14">
+    <div class="kicker">JUNCTION 01 · THERMAL / ACOUSTIC SCAN</div>
+    <div class="num">01<small>LEAK</small></div>
+    <h2>איתור נזילות <em>בנקודה המדויקת</em></h2>
+    <p>כתם רטיבות בקיר, רצפה לחה, חשבון מים שקפץ בלי סיבה — מוטי מאתר את מקור הנזילה בקירות, ברצפה או בצנרת <b>בעזרת ציוד ייעודי, בלי לפתוח קירות על עיוור</b>, וסותם אותה בדיוק שם.</p>
+    <a class="cta" href="tel:+972525141472">לאיתור נזילה<span class="line"></span></a>
+  </article>
+
+  <article class="panel station side-l" data-c="0.27">
+    <div class="kicker">JUNCTION 02 · INTERNAL SLEEVE REPAIR</div>
+    <div class="num">02<small>SEAL</small></div>
+    <h2>תיקון פנים צנרת <em>ללא הרס</em></h2>
+    <p>השרוול נסגר על הדליפה מבפנים — <b>בלי שבירת קירות ורצפות, בלי לכלוך מיותר</b>. פלסטיק, ברזל או PVC: לכל סוגי הצנרת יש פתרון שמגן על הבית וחוסך שיקום יקר.</p>
+    <a class="cta" href="https://wa.me/972525141472" target="_blank" rel="noopener">לשליחת תמונה בוואטסאפ<span class="line"></span></a>
+  </article>
+
+  <article class="panel station side-r" data-c="0.40">
+    <div class="kicker">JUNCTION 03 · DRAIN &amp; SEWAGE</div>
+    <div class="num">03<small>DRAIN</small></div>
+    <h2>פתיחת סתימות <em>וביוב</em></h2>
+    <p>כיור שמתרוקן לאט, מקלחת שמצטברים בה מים, אסלה שלא יורדת או ריח ביוב — פותחים סתימות בכיור, בשירותים, במקלחת ובקו הראשי, <b>ובודקים גם למה הסתימה חוזרת</b>.</p>
+    <a class="cta" href="tel:+972525141472">לפתיחת סתימה<span class="line"></span></a>
+  </article>
+
+  <article class="panel station side-l" data-c="0.53">
+    <div class="kicker">JUNCTION 04 · PIPES &amp; FIXTURES</div>
+    <div class="num">04<small>PIPES</small></div>
+    <h2>צנרת, ברזים <em>וכלים סניטריים</em></h2>
+    <p>תיקון והחלפת קטעי צנרת מים וביוב, טיפול בלחץ מים נמוך, והתקנה נקייה עם בדיקת חיבורים לפני שעוזבים.</p>
+    <div class="chips">
+      <span>החלפת צנרת</span><span>ברזים וסוללות</span><span>מיכלי הדחה</span>
+      <span>אסלות וכיורים</span><span>מדיח ומכונת כביסה</span><span>תקלות דחופות והצפות</span>
+    </div>
+  </article>
+
+  <article class="panel station side-r" data-c="0.66">
+    <div class="kicker">JUNCTION 05 · SOLAR / ELECTRIC HEAT</div>
+    <div class="num">05<small>HEAT</small></div>
+    <h2>דודי שמש <em>וחשמל</em></h2>
+    <p>אין מים חמים, המים חמים רק חלקית, הדוד נוזל או המפסק קופץ — מאבחנים אם הבעיה באלמנט, בתרמוסטט, בצנרת או בדוד עצמו, <b>ומתקנים או מחליפים לפי הצורך</b>.</p>
+    <a class="cta" href="tel:+972525141472">לבדיקת הדוד<span class="line"></span></a>
+  </article>
+
+  <article class="panel scene reviews-panel" data-c="0.79">
+    <div class="kicker">MIDRAG RATING · 06</div>
+    <div class="score">9.73</div>
+    <div class="stars">★★★★★</div>
+    <p><b>122 חוות דעת במידרג</b> — כל נקודת אור סביבכם היא לקוח. הדירוג לפי מידרג, עם ביקורות מהחודשים האחרונים.</p>
+    <div class="facts">
+      <div><span class="k">Experience</span><span><b>15+</b> שנות ניסיון</span></div>
+      <div><span class="k">Specialty</span><span>תיקוני פנים צנרת ללא הרס</span></div>
+      <div><span class="k">Area</span><span>חיפה</span></div>
+    </div>
+  </article>
+
+  <article class="panel scene book-panel" data-c="0.93">
+    <div class="kicker">OUT OF THE PIPE · CALL MOTI</div>
+    <h2 style="margin:0 0 1vh">הסתימה לא תיפתח מעצמה</h2>
+    <a class="phone" href="tel:+972525141472">052-514-1472</a>
+    <br><a class="wa-btn" href="https://wa.me/972525141472" target="_blank" rel="noopener">שליחת הודעת וואטסאפ ←</a>
+    <div class="book-grid">
+      <div><div class="k">Step 01</div><b>הערכה ראשונית בטלפון.</b> מתארים את הבעיה, מוטי שואל כמה שאלות ממוקדות.</div>
+      <div><div class="k">Step 02</div><b>מחיר ברור לפני שמתחילים.</b> אחרי אבחון במקום — בלי הפתעות בסוף.</div>
+      <div><div class="k">Step 03</div><b>בדיקה משותפת בסיום.</b> פותחים ברזים, בודקים חיבורים, עוזבים רק כשהכול עובד.</div>
+    </div>
+    <div class="footline">
+      <span>קונספט דמו לא רשמי — הצעת עיצוב. הדירוג 9.73 מ־122 חוות דעת לפי מידרג.</span>
+      <span class="en">Moti · Gal Or Plumbing · Haifa</span>
+    </div>
+  </article>
+</div></section>
+<div id="callbar"><div class="row">
+  <a class="call" href="tel:+972525141472">חייגו <span class="num">052-514-1472</span></a>
+  <a class="wa" href="https://wa.me/972525141472" target="_blank" rel="noopener">וואטסאפ</a>
+</div></div>
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+"use strict";
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isMobile = innerWidth < 760;
+const qaP = location.hash.indexOf('#p=')===0 ? parseFloat(location.hash.slice(3)) : NaN;
+let lenis=null;
+if(!reduced && window.Lenis && isNaN(qaP)){
+  lenis=new Lenis({duration:1.35,smoothWheel:true});
+  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf);};
+  requestAnimationFrame(raf);
+}
+const journey=document.getElementById('journey');
+function scrollToP(p){
+  const y=journey.offsetTop + p*(journey.offsetHeight-innerHeight);
+  if(lenis) lenis.scrollTo(y,{duration:1.9}); else scrollTo({top:y,behavior:reduced?'auto':'smooth'});
+}
+document.querySelectorAll('[data-goto]').forEach(el=>el.addEventListener('click',()=>scrollToP(+el.dataset.goto)));
+const railBtns=[...document.querySelectorAll('#rail button')];
+railBtns.forEach(b=>b.addEventListener('click',()=>scrollToP(+b.dataset.p)));
+
+/* flow waveform */
+const flowPath=document.getElementById('flow-path'),flowVal=document.getElementById('flow-val');
+let flowPhase=0;
+function drawFlow(dt,leak){
+  flowPhase+=dt*2.2;
+  let d='';
+  for(let x=0;x<=1200;x+=8){
+    const u=x/1200;
+    const dip=leak*Math.exp(-Math.pow((u-.62)*7,2))*.55;
+    const y=40-Math.sin(u*22-flowPhase*3)*7*(1-dip)-Math.sin(u*5-flowPhase)*4+dip*16;
+    d+=(x?'L':'M')+x+' '+y.toFixed(1)+' ';
+  }
+  flowPath.setAttribute('d',d);
+}
+
+const wrap=document.getElementById('pipe');
+let renderer;
+try{renderer=new THREE.WebGLRenderer({antialias:true});}
+catch(e){wrap.style.background='radial-gradient(60% 50% at 50% 45%,#0a4252,#03222c)';return;}
+renderer.setPixelRatio(Math.min(devicePixelRatio,isMobile?1.8:1.75));
+renderer.setSize(innerWidth,innerHeight);
+wrap.appendChild(renderer.domElement);
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x03222c);
+scene.fog=new THREE.FogExp2(0x03222c,.020);
+const camera=new THREE.PerspectiveCamera(58,innerWidth/innerHeight,.1,220);
+camera.position.set(0,0,8);
+
+scene.add(new THREE.AmbientLight(0x2a6b74,.5));
+const camLight=new THREE.PointLight(0xffc490,32,30,1.7);scene.add(camLight);
+const tealLight=new THREE.PointLight(0x5eead4,13,26,1.8);scene.add(tealLight);
+const leakLight=new THREE.PointLight(0xff7a2e,0,22,1.6);leakLight.position.set(1.6,1.6,-33);scene.add(leakLight);
+const heatLight=new THREE.PointLight(0xff9a3c,40,30,1.7);heatLight.position.set(0,0,-84);scene.add(heatLight);
+
+/* ---- main pipe interior (shader) ---- */
+const pipeMat=new THREE.ShaderMaterial({
+  side:THREE.BackSide,
+  uniforms:{uTime:{value:0},uLeak:{value:1},uCamZ:{value:8}},
+  vertexShader:[
+    'varying vec3 vPos; varying vec3 vWorld;',
+    'void main(){vPos=position;',
+    'vec4 w=modelMatrix*vec4(position,1.); vWorld=w.xyz;',
+    'gl_Position=projectionMatrix*viewMatrix*w;}'
+  ].join('\n'),
+  fragmentShader:[
+    'varying vec3 vPos; varying vec3 vWorld;',
+    'uniform float uTime,uLeak,uCamZ;',
+    'float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}',
+    'float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);',
+    'return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}',
+    'void main(){',
+    'float ang=atan(vPos.x,vPos.z);',           /* around circumference */
+    'float len=vWorld.z;',                       /* along pipe */
+    'float top=.5+.5*cos(ang);',                 /* vPos.z ~ up after rotation */
+    'vec3 copper=vec3(.34,.17,.08);',
+    'vec3 copperHi=vec3(.66,.34,.16);',
+    'vec3 teal=vec3(.015,.13,.16);',
+    'vec3 col=mix(teal,copper,.22+.5*top);',
+    'col=mix(col,copperHi,pow(top,3.)*.38);',
+    /* longitudinal brushed seams */
+    'float seam=smoothstep(.96,1.,sin(ang*24.)*.5+.5);',
+    'col*=1.-seam*.22;',
+    /* ring bands every 6m */
+    'float band=smoothstep(.90,.99,sin(len*1.047)*.5+.5);',
+    'col=mix(col,copperHi*.8,band*.32);',
+    /* grime / patina noise */
+    'float n=noise(vec2(ang*4.,len*.35));',
+    'col*= .78+.38*n;',
+    'float patina=smoothstep(.62,.85,noise(vec2(ang*2.5+9.,len*.18)));',
+    'col=mix(col,vec3(.16,.55,.48),patina*.35);',
+    /* water sheen streaks flowing toward camera */
+    'float streak=noise(vec2(ang*24.,len*.9-uTime*3.2));',
+    'col+=vec3(.30,.80,.75)*pow(streak,3.5)*.20;',
+    /* thermal leak glow around z=-34 */
+    'float lg=exp(-pow((len+34.)/2.1,2.))*uLeak;',
+    'float crack=smoothstep(.75,.98,noise(vec2(ang*9.,len*2.2)));',
+    'col+=vec3(1.,.40,.10)*lg*(.18+crack*.85);',
+    /* warm heater zone z=-84 */
+    'float hg=exp(-pow((len+84.)/6.,2.));',
+    'col+=vec3(.9,.45,.15)*hg*.28;',
+    /* distance shading from camera */
+    'float dist=abs(len-uCamZ);',
+    'col*=exp(-dist*.020)*.98+.04;',
+    'gl_FragColor=vec4(col,1.);}'
+  ].join('\n')
+});
+const pipe=new THREE.Mesh(new THREE.CylinderGeometry(3.4,3.4,170,64,1,true),pipeMat);
+pipe.rotation.x=Math.PI/2;pipe.position.z=-62;scene.add(pipe);
+
+/* flange rings + bolts */
+const copperMat=new THREE.MeshStandardMaterial({color:0xb96a38,metalness:.85,roughness:.32,emissive:0x2a1206});
+const darkMetal=new THREE.MeshStandardMaterial({color:0x1d4a54,metalness:.8,roughness:.4,emissive:0x062a30});
+const tealGlowMat=new THREE.MeshBasicMaterial({color:0x5eead4,transparent:true,opacity:.55});
+for(let i=0;i<24;i++){
+  const z=4-i*6;
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(3.38,i%4===0?.16:.085,12,72),i%2?darkMetal:copperMat);
+  ring.position.z=z;scene.add(ring);
+  if(i%4===0){
+    const glow=new THREE.Mesh(new THREE.TorusGeometry(3.30,.022,8,72),tealGlowMat);
+    glow.position.z=z+.22;scene.add(glow);
+    for(let b=0;b<10;b++){
+      const a=b/10*Math.PI*2;
+      const bolt=new THREE.Mesh(new THREE.SphereGeometry(.09,10,10),copperMat);
+      bolt.position.set(Math.cos(a)*3.28,Math.sin(a)*3.28,z+.16);scene.add(bolt);
+    }
+  }
+}
+
+/* glow sprite texture */
+function glowTexture(inner,mid){
+  const c=document.createElement('canvas');c.width=c.height=256;
+  const g=c.getContext('2d'),gr=g.createRadialGradient(128,128,0,128,128,128);
+  gr.addColorStop(0,inner);gr.addColorStop(.45,mid);gr.addColorStop(1,'rgba(0,0,0,0)');
+  g.fillStyle=gr;g.fillRect(0,0,256,256);
+  return new THREE.CanvasTexture(c);
+}
+const dotTex=glowTexture('rgba(255,255,255,1)','rgba(255,255,255,.35)');
+function makePoints(count,size,opacity){
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(count*3),3));
+  g.setAttribute('color',new THREE.BufferAttribute(new Float32Array(count*3),3));
+  return new THREE.Points(g,new THREE.PointsMaterial({size:size,map:dotTex,transparent:true,opacity:opacity,
+    vertexColors:true,blending:THREE.AdditiveBlending,depthWrite:false,sizeAttenuation:true}));
+}
+function makeSprite(tex,scale,opacity){
+  const s=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,opacity:opacity,
+    blending:THREE.AdditiveBlending,depthWrite:false}));
+  s.scale.set(scale,scale,1);return s;
+}
+
+/* water flow particles (repeating 12m tile, streams past camera) */
+const FLOW_N=isMobile?1400:2600;
+const flow=makePoints(FLOW_N,.055,.85);
+{
+  const a=flow.geometry.attributes.position.array,c=flow.geometry.attributes.color.array;
+  for(let i=0;i<FLOW_N;i++){
+    const ang=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*2.95;
+    a[i*3]=Math.cos(ang)*r;a[i*3+1]=Math.sin(ang)*r;a[i*3+2]=-Math.random()*132+8;
+    const w=Math.random();
+    c[i*3]=.35+w*.45;c[i*3+1]=.85;c[i*3+2]=.82-w*.25;
+  }
+}
+scene.add(flow);
+const bubbles=makePoints(isMobile?120:220,.16,.5);
+{
+  const a=bubbles.geometry.attributes.position.array,c=bubbles.geometry.attributes.color.array;
+  for(let i=0;i<a.length;i+=3){
+    const ang=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*2.7;
+    a[i]=Math.cos(ang)*r;a[i+1]=Math.sin(ang)*r;a[i+2]=-Math.random()*132+8;
+    c[i]=.7;c[i+1]=.95;c[i+2]=.92;
+  }
+}
+scene.add(bubbles);
+
+/* ---- leak: glow, spray, scan rings ---- */
+const leakPos=new THREE.Vector3(2.35,2.35,-34);
+const leakGlow=makeSprite(glowTexture('rgba(255,190,110,.95)','rgba(255,110,30,.4)'),4.6,.9);
+leakGlow.position.copy(leakPos);scene.add(leakGlow);
+const SPRAY_N=420;
+const spray=makePoints(SPRAY_N,.05,.95);
+const spraySeed=[];
+{
+  const c=spray.geometry.attributes.color.array;
+  for(let i=0;i<SPRAY_N;i++){
+    spraySeed.push({u:Math.random(),a:Math.random()*Math.PI*2,s:.5+Math.random()});
+    c[i*3]=.75;c[i*3+1]=.95;c[i*3+2]=.92;
+  }
+}
+scene.add(spray);
+const scanRings=[];
+for(let i=0;i<3;i++){
+  const r=new THREE.Mesh(new THREE.TorusGeometry(3.28,.03,8,80),
+    new THREE.MeshBasicMaterial({color:0x5eead4,transparent:true,opacity:.0}));
+  r.position.z=-34;scene.add(r);scanRings.push(r);
+}
+/* crosshair brackets at leak */
+const bracketMat=new THREE.LineBasicMaterial({color:0x5eead4,transparent:true,opacity:0});
+const brackets=new THREE.Group();
+[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(s=>{
+  const pts=[new THREE.Vector3(s[0]*.85,s[1]*.55,0),new THREE.Vector3(s[0]*.85,s[1]*.85,0),
+             new THREE.Vector3(s[0]*.55,s[1]*.85,0)];
+  brackets.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),bracketMat));
+});
+brackets.position.set(1.55,1.55,-33.2);scene.add(brackets);
+
+/* ---- repair sleeve (seals leak from inside) ---- */
+const sleeveMat=new THREE.MeshStandardMaterial({color:0x0d5a52,metalness:.55,roughness:.25,
+  transparent:true,opacity:0,side:THREE.DoubleSide,emissive:0x0b4f46});
+const sleeve=new THREE.Mesh(new THREE.CylinderGeometry(3.16,3.16,7.5,64,1,true),sleeveMat);
+sleeve.rotation.x=Math.PI/2;sleeve.position.z=-34;scene.add(sleeve);
+const sleeveBands=[];
+[-3.4,0,3.4].forEach(dz=>{
+  const b=new THREE.Mesh(new THREE.TorusGeometry(3.16,.11,12,72),
+    new THREE.MeshStandardMaterial({color:0xe08a4c,metalness:.9,roughness:.25,transparent:true,opacity:0,emissive:0x38190a}));
+  b.position.z=-34+dz;scene.add(b);sleeveBands.push(b);
+});
+
+/* ---- junctions: branch pipe + valve wheel + gauge ---- */
+const valveWheels=[],gaugeNeedles=[];
+function junction(z,side,warm){
+  const g=new THREE.Group();g.position.z=z;g.position.y=.35;g.scale.setScalar(.62);scene.add(g);
+  const dir=side; /* +1 right-up, -1 left-up */
+  const branch=new THREE.Mesh(new THREE.CylinderGeometry(.78,.78,2.6,36,1,true),
+    new THREE.MeshStandardMaterial({color:warm?0xc97a3e:0x2a7d8c,metalness:.8,roughness:.35,
+      side:THREE.DoubleSide,emissive:warm?0x331806:0x06303a}));
+  branch.position.set(dir*3.6,2.55,0);branch.rotation.z=dir*-0.72;g.add(branch);
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(.78,.09,12,48),copperMat);
+  rim.position.set(dir*4.55,3.55,0);rim.rotation.y=dir*0.72;rim.rotation.x=.2;g.add(rim);
+  const capGlow=makeSprite(glowTexture(warm?'rgba(255,180,100,.9)':'rgba(140,255,235,.9)',
+    warm?'rgba(255,120,40,.35)':'rgba(40,200,190,.3)'),3.4,.75);
+  capGlow.position.set(dir*4.4,3.45,0);g.add(capGlow);
+  /* valve wheel on wall */
+  const wheel=new THREE.Group();
+  wheel.add(new THREE.Mesh(new THREE.TorusGeometry(.62,.07,10,44),
+    new THREE.MeshStandardMaterial({color:0xd95f33,metalness:.7,roughness:.35,emissive:0x2e0f04})));
+  for(let s=0;s<3;s++){
+    const spoke=new THREE.Mesh(new THREE.CylinderGeometry(.045,.045,1.2,8),copperMat);
+    spoke.rotation.z=s*Math.PI/3;wheel.add(spoke);
+  }
+  wheel.position.set(dir*2.15,-1.5,.6);wheel.rotation.y=dir*-.5;g.add(wheel);
+  valveWheels.push(wheel);
+  /* pressure gauge */
+  const gauge=new THREE.Group();
+  const face=new THREE.Mesh(new THREE.CircleGeometry(.52,40),
+    new THREE.MeshBasicMaterial({color:0xf2ead9}));
+  gauge.add(face);
+  const gring=new THREE.Mesh(new THREE.TorusGeometry(.52,.06,10,44),copperMat);gauge.add(gring);
+  for(let tI=0;tI<=8;tI++){
+    const a=Math.PI*.75+tI/8*Math.PI*1.5;
+    const tick=new THREE.Mesh(new THREE.BoxGeometry(.03,.11,.01),
+      new THREE.MeshBasicMaterial({color:0x17323a}));
+    tick.position.set(Math.cos(a)*.4,Math.sin(a)*.4,.012);tick.rotation.z=a+Math.PI/2;gauge.add(tick);
+  }
+  const needle=new THREE.Mesh(new THREE.BoxGeometry(.035,.42,.012),
+    new THREE.MeshBasicMaterial({color:0xd95f33}));
+  needle.geometry.translate(0,.16,0);needle.position.z=.02;gauge.add(needle);
+  gaugeNeedles.push(needle);
+  gauge.position.set(-dir*2.3,1.3,.8);gauge.rotation.y=dir*.42;g.add(gauge);
+  return g;
+}
+junction(-52, 1,false);   /* drain */
+junction(-66,-1,false);   /* pipes */
+junction(-80, 1,true);    /* heat  */
+
+/* heater coil helix */
+{
+  const pts=[];
+  for(let i=0;i<=220;i++){
+    const u=i/220,a=u*Math.PI*10;
+    pts.push(new THREE.Vector3(Math.cos(a)*1.7,Math.sin(a)*1.7,-80-u*9));
+  }
+  const coil=new THREE.Mesh(
+    new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),300,.085,8,false),
+    new THREE.MeshStandardMaterial({color:0xff8a3c,emissive:0xb34a08,metalness:.6,roughness:.3}));
+  scene.add(coil);
+  const hg=makeSprite(glowTexture('rgba(255,190,110,.9)','rgba(255,110,30,.35)'),9,.55);
+  hg.position.set(0,0,-85);scene.add(hg);
+}
+
+/* ---- rating constellation: 122 droplets in a droplet ring ---- */
+const rating=new THREE.Group();rating.position.set(isMobile?0:-1.5,.25,-99);scene.add(rating);
+{
+  const N=122,pts=makePoints(N,.17,1);
+  const a=pts.geometry.attributes.position.array,c=pts.geometry.attributes.color.array;
+  for(let i=0;i<N;i++){
+    const t=i/N*Math.PI*2,layer=.88+Math.random()*.22;
+    /* droplet outline */
+    const r=2.15*(0.72+0.42*Math.sin(t-Math.PI/2)*.5+.28*Math.cos(t));
+    a[i*3]=Math.sin(t)*r*layer+(Math.random()-.5)*.22;
+    a[i*3+1]=(-Math.cos(t)*r*1.18+.55)*layer+(Math.random()-.5)*.22;
+    a[i*3+2]=(Math.random()-.5)*1.5;
+    const w=Math.random();c[i*3]=1;c[i*3+1]=.66+w*.26;c[i*3+2]=.36+w*.3;
+  }
+  rating.add(pts);rating.userData.pts=pts;
+  const field=makePoints(isMobile?350:650,.045,.6);
+  const fa=field.geometry.attributes.position.array,fc=field.geometry.attributes.color.array;
+  for(let i=0;i<fa.length;i+=3){
+    const ang=Math.random()*Math.PI*2,rr=Math.sqrt(Math.random())*3.1;
+    fa[i]=Math.cos(ang)*rr;fa[i+1]=Math.sin(ang)*rr;fa[i+2]=(Math.random()-.5)*12;
+    fc[i]=.55;fc[i+1]=.92;fc[i+2]=.88;
+  }
+  rating.add(field);rating.userData.field=field;
+  const halo=makeSprite(glowTexture('rgba(255,196,130,.85)','rgba(224,138,76,.3)'),11,.4);
+  halo.position.z=-2.5;rating.add(halo);
+}
+
+/* ---- finale: bright opening ---- */
+const finale=new THREE.Group();finale.position.set(0,0,-118);scene.add(finale);
+{
+  const disc=new THREE.Mesh(new THREE.CircleGeometry(3.38,64),
+    new THREE.ShaderMaterial({transparent:true,depthWrite:false,
+      uniforms:{uTime:{value:0}},
+      vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+      fragmentShader:[
+        'varying vec2 vUv;uniform float uTime;',
+        'void main(){vec2 d=vUv-.5;float r=length(d)*2.;',
+        'float swirl=.5+.5*sin(atan(d.y,d.x)*5.-uTime*.8+r*7.);',
+        'vec3 col=mix(vec3(.88,.66,.42),vec3(.06,.42,.46),smoothstep(.05,.95,r));',
+        'col+=vec3(.9,.5,.2)*swirl*.18*(1.-r);',
+        'float a=smoothstep(1.,.82,r);',
+        'gl_FragColor=vec4(col,a);}'
+      ].join('\n')}));
+  finale.add(disc);finale.userData.disc=disc;
+  for(let i=0;i<3;i++){
+    const r=new THREE.Mesh(new THREE.TorusGeometry(3.34-i*.28,.035,8,80),
+      new THREE.MeshBasicMaterial({color:i%2?0x5eead4:0xf4b183,transparent:true,opacity:.8-i*.18}));
+    r.position.z=i*.9;finale.add(r);
+  }
+  const halo=makeSprite(glowTexture('rgba(200,255,244,.9)','rgba(94,234,212,.35)'),13,.6);
+  halo.position.z=1.5;finale.add(halo);
+}
+
+/* ---- camera spline ---- */
+const M=isMobile?0:1;
+const KEYS=[ /* p, camX,camY,camZ, lookX,lookY,lookZ */
+  [0.00, 0,.1,8,        0,0,-14],
+  [0.07, .5*M,.25,-8,   0,0,-30],
+  [0.14, -.9*M,.3,-24.5, 1.3*M,.8,-34],
+  [0.20, -.6*M,.15,-28.5, .6*M,.4,-38],
+  [0.27, .9*M,.2,-31.5, -.4*M,0,-44],
+  [0.34, -.4*M,-.2,-41, .4*M,0,-56],
+  [0.40, -1*M,.1,-45.5, 1.1*M,.4,-56],
+  [0.47, .5*M,.3,-56,  -.5*M,0,-70],
+  [0.53, 1*M,.15,-59.5, -1.1*M,.3,-70],
+  [0.60, -.4*M,-.1,-70, .3*M,0,-84],
+  [0.66, -1*M,.2,-73.5, .8*M,.2,-86],
+  [0.73, .4*M,.3,-86,  -.7*M,.2,-99],
+  [0.79, 1.1*M,.35,-90.5, -1.2*M,.25,-99],
+  [0.87, .3*M,.2,-100, 0,.1,-118],
+  [0.93, 0,.35,-103.5, 0,.5,-118],
+  [1.00, 0,.4,-104.5,  0,.55,-118]
+];
+function camAt(p){
+  let i=0;while(i<KEYS.length-2 && p>KEYS[i+1][0])i++;
+  const A=KEYS[i],B=KEYS[i+1];
+  let f=(p-A[0])/Math.max(.0001,B[0]-A[0]);f=Math.min(1,Math.max(0,f));
+  f=f*f*(3-2*f);
+  const out=[];for(let k=1;k<7;k++)out.push(A[k]+(B[k]-A[k])*f);
+  return out;
+}
+const panels=[...document.querySelectorAll('.panel[data-c]')];
+const heroTitle=document.getElementById('hero-title'),heroSub=document.getElementById('hero-sub'),
+      scrollHint=document.getElementById('scroll-hint');
+const hudMode=document.getElementById('hud-mode'),hudDepth=document.getElementById('hud-depth'),
+      hudStatus=document.getElementById('hud-status');
+const gaugeNeedle=document.getElementById('gauge-needle'),gaugeArc=document.getElementById('gauge-arc'),
+      gaugeVal=document.getElementById('gauge-val');
+const SCENES=[
+  {p:.14,mode:'LEAK SCAN'},{p:.27,mode:'SEALING'},{p:.40,mode:'DRAIN'},
+  {p:.53,mode:'PIPES'},{p:.66,mode:'HEATING'},{p:.79,mode:'RATING'},{p:.93,mode:'CALL'}
+];
+function journeyProgress(){
+  const r=journey.getBoundingClientRect();
+  return Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+}
+if(window.gsap && !reduced && isNaN(qaP)){
+  gsap.from('.hero-title .line-inner',{yPercent:118,duration:1.5,ease:'power4.out',stagger:.15,delay:.15});
+  gsap.from('.hero-title .kicker',{opacity:0,y:16,duration:1.1,ease:'power3.out',delay:.75});
+  gsap.from('#hero-sub',{opacity:0,y:-16,duration:1.2,ease:'power3.out',delay:.9});
+  gsap.from('header',{opacity:0,y:-22,duration:1,ease:'power3.out',delay:.4});
+  const pill=document.querySelector('.call-pill');
+  if(pill && matchMedia('(pointer:fine)').matches){
+    pill.addEventListener('mousemove',e=>{
+      const r=pill.getBoundingClientRect();
+      gsap.to(pill,{x:(e.clientX-r.left-r.width/2)*.35,y:(e.clientY-r.top-r.height/2)*.45,duration:.4,ease:'power3.out'});
+    });
+    pill.addEventListener('mouseleave',()=>gsap.to(pill,{x:0,y:0,duration:.7,ease:'elastic.out(1,.45)'}));
+  }
+}
+if(!isNaN(qaP))setTimeout(()=>{scrollTo(0,journey.offsetTop+qaP*(journey.offsetHeight-innerHeight));},60);
+
+let progress=isNaN(qaP)?0:qaP,mouseX=0,mouseY=0,sMX=0,sMY=0;
+addEventListener('mousemove',e=>{mouseX=e.clientX/innerWidth-.5;mouseY=e.clientY/innerHeight-.5;});
+const clock=new THREE.Clock();
+const lookTarget=new THREE.Vector3();
+const sprayPos=spray.geometry.attributes.position;
+
+function tick(){
+  requestAnimationFrame(tick);
+  const dt=Math.min(clock.getDelta(),.05),t=reduced?0:clock.elapsedTime;
+  progress+=(journeyProgress()-progress)*((reduced||!isNaN(qaP))?1:.065);
+  const p=progress;
+  sMX+=(mouseX-sMX)*.04;sMY+=(mouseY-sMY)*.04;
+  const c=camAt(p);
+  camera.position.set(c[0]+sMX*.85,c[1]-sMY*.55+Math.sin(t*.7)*.05,c[2]);
+  lookTarget.set(c[3]+sMX*.5,c[4]-sMY*.3,c[5]);
+  camera.lookAt(lookTarget);
+  camera.rotation.z+=Math.sin(t*.45)*.012+sMX*.03;
+  camLight.position.set(camera.position.x,camera.position.y+.6,camera.position.z-2.5);
+  tealLight.position.set(camera.position.x,camera.position.y-1,camera.position.z-9);
+  pipeMat.uniforms.uTime.value=t;
+  pipeMat.uniforms.uCamZ.value=camera.position.z;
+
+  /* leak -> sealed across repair scene */
+  const seal=Math.min(1,Math.max(0,(p-.195)/.07));
+  const sealEase=seal*seal*(3-2*seal);
+  const leak=1-sealEase;
+  pipeMat.uniforms.uLeak.value=leak*(p<.45?1:Math.max(0,1-(p-.45)/.05));
+  leakGlow.material.opacity=.8*leak*(.8+.2*Math.sin(t*6));
+  leakGlow.scale.setScalar(3.3+Math.sin(t*5)*.4);
+  leakLight.intensity=55*leak*(.75+.25*Math.sin(t*7));
+  spray.material.opacity=.95*leak;
+  if(leak>.02){
+    const a=sprayPos.array;
+    for(let i=0;i<SPRAY_N;i++){
+      const s=spraySeed[i],u=(s.u+t*.55*s.s)%1;
+      const spread=u*1.15;
+      a[i*3]  =leakPos.x-u*2.5+Math.cos(s.a)*spread*.55;
+      a[i*3+1]=leakPos.y-u*2.7+Math.sin(s.a)*spread*.55-u*u*1.1;
+      a[i*3+2]=leakPos.z+(Math.sin(s.a*3.)*.5)*u*1.6;
+    }
+    sprayPos.needsUpdate=true;
+  }
+  /* scan rings sweep around leak during detection */
+  const scanOn=(p>.07&&p<.24)?1:0;
+  scanRings.forEach((r,i)=>{
+    r.position.z=-34+Math.sin(t*1.5+i*2.1)*2.6;
+    r.material.opacity+=(((scanOn?.5:0))-r.material.opacity)*.06;
+    const s=1+Math.sin(t*3+i)*.012;r.scale.set(s,s,1);
+  });
+  bracketMat.opacity+=(((p>.09&&p<.23)?.95:0)-bracketMat.opacity)*.06;
+  brackets.rotation.z=Math.sin(t*1.2)*.06;
+  /* sleeve closes in */
+  sleeveMat.opacity=.30*sealEase;
+  sleeve.scale.set(1,1,.25+.75*sealEase);
+  sleeveBands.forEach((b,i)=>{b.material.opacity=sealEase;b.position.z=-34+[-3.4,0,3.4][i]*sealEase;});
+  /* flow streaming */
+  const flowSpeed=reduced?0:dt*(5.5+p*3);
+  flow.position.z=(flow.position.z+flowSpeed)%132;
+  bubbles.position.z=(bubbles.position.z+flowSpeed*.55)%132;
+  bubbles.position.y=Math.sin(t*.8)*.12;
+  valveWheels.forEach((w,i)=>{w.rotation.z=t*(.25+i*.12)+p*9;});
+  /* pressure: dips at leak, recovers after seal, pulses at heater */
+  let pressure=3.1-leak*Math.exp(-Math.pow((p-.14)/.09,2))*1.5
+                 +Math.exp(-Math.pow((p-.66)/.07,2))*.55
+                 +Math.sin(t*2.1)*.06;
+  pressure=Math.max(1.1,Math.min(4.2,pressure));
+  const pFrac=(pressure-1)/3.4;
+  gaugeNeedle.setAttribute('transform','rotate('+(-78+pFrac*156)+' 52 56)');
+  gaugeArc.setAttribute('stroke-dashoffset',String(145*(1-pFrac*.92)));
+  gaugeArc.setAttribute('stroke',pressure<2.1?'#f4b183':'#5eead4');
+  gaugeVal.textContent=pressure.toFixed(1)+' bar';
+  gaugeNeedles.forEach((n,i)=>{n.rotation.z=2.35-pFrac*4.7+Math.sin(t*2+i)*.05;});
+  const flowRate=11+Math.sin(t*1.6)*1.4-leak*Math.exp(-Math.pow((p-.14)/.09,2))*5.5;
+  flowVal.textContent=flowRate.toFixed(1);
+  drawFlow(reduced?0:dt,leak*Math.exp(-Math.pow((p-.14)/.12,2)));
+  heatLight.intensity=34+Math.sin(t*3.2)*9;
+  if(rating.userData.pts){
+    const s=1+Math.sin(t*1.4)*.04;
+    rating.userData.pts.scale.set(s,s,1);
+    rating.rotation.y=Math.sin(t*.25)*.28;
+    rating.userData.field.rotation.z=t*.03;
+  }
+  if(finale.userData.disc)finale.userData.disc.material.uniforms.uTime.value=t;
+
+  /* panels */
+  const heroO=Math.max(0,1-p/.05);
+  heroTitle.style.opacity=heroO;heroSub.style.opacity=heroO;scrollHint.style.opacity=heroO;
+  heroTitle.style.transform='translateY('+(-p*850)+'px)';
+  let nearest=0,nd=9;
+  panels.forEach(el=>{
+    const c0=+el.dataset.c,d=p-c0;
+    const width=c0>.9?.07:.05;
+    let o=Math.min(1,Math.max(0,1-Math.abs(d)/width));
+    o=o*o*(3-2*o);
+    el.style.opacity=o;
+    el.style.pointerEvents=o>.6?'auto':'none';
+    el.style.transform=(isMobile||el.classList.contains('book-panel'))
+      ? 'translateY('+(d*430)+'px)'
+      : 'translateY(calc(-50% + '+(d*540)+'px))';
+    if(Math.abs(d)<nd){nd=Math.abs(d);nearest=c0;}
+  });
+  railBtns.forEach(b=>b.classList.toggle('active',Math.abs(+b.dataset.p-nearest)<.01&&p>.05));
+  let sceneIdx=-1;SCENES.forEach((s,i)=>{if(p>=s.p-.045)sceneIdx=i;});
+  hudMode.textContent=sceneIdx<0?'FLOW':SCENES[sceneIdx].mode;
+  hudDepth.textContent=Math.max(0,(8-camera.position.z)*.42).toFixed(1)+' m';
+  if(p<.09){hudStatus.textContent='SCANNING…';hudStatus.className='val';}
+  else if(p<.20){hudStatus.textContent='⚠ LEAK LOCATED';hudStatus.className='val';}
+  else if(p<.30){hudStatus.textContent='SEALING FROM INSIDE…';hudStatus.className='val';}
+  else{hudStatus.textContent='✓ SEALED — NO DEMOLITION';hudStatus.className='val sealed';}
+  renderer.render(scene,camera);
+}
+tick();
+addEventListener('resize',()=>{
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+});
+})();
+</script>
+</body>
+</html>
